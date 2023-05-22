@@ -1,8 +1,6 @@
-# ZLInflator Wiki
-
 Welcome to the ZLInflator Wiki! If you have not downloaded ZLInflator, [download it](https://github.com/zsliu98/ZLInflator/releases) and try it!
 
-## Usages
+# Usages
 
 - `IN Gain`: the amount of gain applied to the input signal (before saturation)
 - `OUT Gain`: the amount of gain applied to the output signal (after saturation)
@@ -22,7 +20,7 @@ Welcome to the ZLInflator Wiki! If you have not downloaded ZLInflator, [download
 - `Over Sampling`: the over-sampling rate (`OFF` means no over-sampling)
   - when `Over Sampling` is `OFF`, the plugin has no latency
 
-## Design
+# Design
 
 ```mermaid
 flowchart LR
