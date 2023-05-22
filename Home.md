@@ -42,5 +42,5 @@ Denote the wave-shaper function of `1st Style` or `2nd Style` as $f(x;c)$ ($x$ i
 - `Quadratic` $$f(x;c)=2x-x^2$$
 - `Cubic` $$f(x;c)=-x^3+x^2+x$$
 - `Quartic` $$f(x;c)=(3c-1)x^4+(1-6c)x^3+3cx^2+x$$
-- `SigMOD` $$f(x;c)=\frac{1}{\text{sigmoid}(2.5c+0.5)}\left((2.5c+0.5)x-0.5\right)$$
-- `SinMOD` $$f(x;c)=\frac{1}{\sin((0.999c+0.001)\frac{\pi}{2})}\sin((0.999c+0.001)\frac{\pi}{2}x)$$
+- `SigMOD` $$f(x;c)=\frac{1}{\text{sigmoid}(2.5c+0.5)}\left(\text{sigmoid}((2.5c+0.5)x)-0.5\right)$$
+- `SinMOD` $$f(x;c)=\frac{1}{\sin((0.999c+0.001)\dfrac{\pi}{2})}\sin((0.999c+0.001)\frac{\pi}{2}x)$$
