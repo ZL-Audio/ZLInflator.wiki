@@ -7,6 +7,7 @@ Welcome to the ZLInflator Wiki! If you have not downloaded ZLInflator, [download
 - `Effect In`: whether the saturation effect is on
 - `Band Split`: whether splits the signal into three bands and saturates them independently
   - when `Band Split` is `ON`, the peak of the output signal may exceed `OUT Gain`
+  - phase shifts are expected because of 4th-order Linkwitz-Riley filters
 - `Low Split`: the lower band-split frequency
 - `High Split`: the higher band-split frequency
 - `1st Style`: the first saturation style
@@ -24,11 +25,16 @@ Welcome to the ZLInflator Wiki! If you have not downloaded ZLInflator, [download
 
 ```mermaid
 flowchart LR
-A(IN Gain) -->O1(Up Sampler)-->D(Band Spliter)-->|Wet| B(Wave Shaper) -->O2(Down Sampler) -->C(OUT Gain)
+A(IN Gain) -->O1(Up Sampler)-->D(Band Splitter)-->|Wet| B(Wave Shaper) -->O2(Down Sampler) -->C(OUT Gain)
 D-->|1-Wet|O2
 ```
 
-
+```mermaid
+flowchart LR
+D(Band Splitter) --> D1(Low Band)
+D --> D2(Mid Band)
+D --> D3(High Band)
+```
 
 ```mermaid
 flowchart LR
