@@ -1,13 +1,13 @@
 Welcome to the ZLInflator Wiki! If you have not downloaded ZLInflator, [download it](https://github.com/zsliu98/ZLInflator/releases) and try it!
 
 # Usages
-
+- To change the UI between the dark mode and the light mode, double click the logo
 - `IN Gain`: the amount of gain applied to the input signal (before saturation)
 - `OUT Gain`: the amount of gain applied to the output signal (after saturation)
 - `Effect In`: whether the saturation effect is on
 - `Band Split`: whether splits the signal into three bands and saturates them independently
+  - based on 4th-order Linkwitz-Riley filters, which introduce phase shifts
   - when `Band Split` is `ON`, the peak of the output signal may exceed `OUT Gain`
-  - phase shifts are expected because of 4th-order Linkwitz-Riley filters
 - `Low Split`: the lower band-split frequency
 - `High Split`: the higher band-split frequency
 - `1st Style`: the first saturation style
@@ -19,6 +19,7 @@ Welcome to the ZLInflator Wiki! If you have not downloaded ZLInflator, [download
 - `Weight`: the weight of the second saturation style (`1 - Weight` is the weight of the first saturation style)
 - `Curve`: the parameter which controls the performance of the second saturation effect
 - `Over Sampling`: the over-sampling rate (`OFF` means no over-sampling)
+  - based on FIR filters (linear phase), which introduce latency
   - when `Over Sampling` is `OFF`, the plugin has no latency
 
 # Design
