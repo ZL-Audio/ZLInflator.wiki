@@ -1,7 +1,7 @@
 Welcome to the ZLInflator Wiki! If you have not downloaded ZLInflator, [download it](https://github.com/zsliu98/ZLInflator/releases) and try it!
 
 # Usages
-- To change the UI between the dark mode and the light mode, double click the logo
+- To change the UI between the dark mode and the light mode, double-click the logo
 - `IN Gain`: the amount of gain applied to the input signal (before saturation)
 - `OUT Gain`: the amount of gain applied to the output signal (after saturation)
 - `Effect In`: whether the saturation effect is on
