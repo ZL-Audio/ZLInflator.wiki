@@ -1,4 +1,4 @@
-Welcome to the ZLInflator Wiki! If you have not downloaded ZLInflator, [download it](https://github.com/zsliu98/ZLInflator/releases) and try it!
+Welcome to the ZLInflator Wiki! If you have not downloaded ZLInflator, [download it](https://github.com/ZL-Audio/ZLInflator/releases) and try it!
 
 # Usages
 - To change the UI between the dark mode and the light mode, double-click the logo
