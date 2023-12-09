@@ -21,6 +21,9 @@ Welcome to the ZLInflator Wiki! If you have not downloaded ZLInflator, [download
 - `Over Sampling`: the over-sampling rate (`OFF` means no over-sampling)
   - based on FIR filters (linear phase), which introduce latency
   - when `Over Sampling` is `OFF`, the plugin has no latency
+- `Auto Gain`: whether applies auto-gain-compensation to the output
+  - only as a reference (not based on real-time analysis of input/output signal)
+
 
 # Design
 
